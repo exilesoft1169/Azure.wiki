@@ -6,3 +6,5 @@ working on https://www.asp.net/mvc/overview/getting-started/getting-started-with
 To make a real application available for other people to use over the Internet, you have to deploy it to a web hosting provider. In this tutorial you'll deploy the Contoso University application to the cloud in Azure.
 
 Enable Code First Migrations. The Migrations feature enables you to change the data model and deploy your changes to production by updating the database schema without having to drop and re-create the database
+
+1)Disable the initializer that you set up earlier by commenting out or deleting the contexts element that you added to the application Web.config file.
