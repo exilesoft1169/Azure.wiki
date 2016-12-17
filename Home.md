@@ -14,6 +14,11 @@ Enable Code First Migrations. The Migrations feature enables you to change the d
 
 3)From the Tools menu, click Library Package Manager and then Package Manager Console.
 
+4) At the PM> prompt enter the following commands:
+
+enable-migrations
+add-migration InitialCreate
+
 
 
 
