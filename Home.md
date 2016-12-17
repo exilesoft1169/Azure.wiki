@@ -12,3 +12,8 @@ Enable Code First Migrations. The Migrations feature enables you to change the d
 2)Also in the application Web.config file, change the name of the database in the connection string to ContosoUniversity2.
 
 
+3)From the Tools menu, click Library Package Manager and then Package Manager Console.
+
+
+
+
