@@ -31,8 +31,8 @@ Add-Migration Initial
 
 4) At the PM> prompt enter the following commands:
 
-enable-migrations
-add-migration InitialCreate
+**enable-migrations**
+**add-migration InitialCreate**
 
 5)  *)Set up the Seed Method
 
@@ -51,6 +51,11 @@ Because the Seed method runs every time you execute the update-database command
 
 
 *you can download the profile of the web after creating a web and then you can use that file to publish without any issues
+
+**updating model new changes to database**
+
+**add-migration ADDCOLAdd**
+**update-database**
 
 
 
