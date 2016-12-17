@@ -1,5 +1,7 @@
 Welcome to the Azure wiki!
 
+example application [please click](http://conotso.azurewebsites.net/)
+
 working on https://www.asp.net/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application
 
 
