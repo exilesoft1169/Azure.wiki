@@ -50,7 +50,7 @@ Because the Seed method runs every time you execute the update-database command
 *Use Server Explorer to inspect the database as you did in the first tutorial, and run the application to verify that everything still works the same as before.
 
 
-
+*you can download the profile of the web after creating a web and then you can use that file to publish without any issues
 
 
 
