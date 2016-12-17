@@ -34,18 +34,20 @@ Add-Migration Initial
 enable-migrations
 add-migration InitialCreate
 
-5)  1)Set up the Seed Method
+5)  *)Set up the Seed Method
 
 When you are dropping and re-creating the database for every data model change, you use the initializer class's Seed method to insert test data, because after every model change the database is dropped and all the test data is lost. With Code First Migrations, test data is retained after database changes, so including test data in the Seed method is typically not necessary. In fact, you don't want the Seed method to insert test data if you'll be using Migrations to deploy the database to production, because the Seed method will run in production. In that case you want the Seed method to insert into the database only the data that you need in production. For example, you might want the database to include actual department names in the Department table when the application becomes available in production.
 
 
 Because the Seed method runs every time you execute the update-database command
 
-2)Build the project
+*)Build the project
 
 
-6)run update-database to create the database in sql
+6) *run update-database to create the database in sql
 
+
+*Use Server Explorer to inspect the database as you did in the first tutorial, and run the application to verify that everything still works the same as before.
 
 
 
