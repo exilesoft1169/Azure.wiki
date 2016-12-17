@@ -8,3 +8,7 @@ To make a real application available for other people to use over the Internet, 
 Enable Code First Migrations. The Migrations feature enables you to change the data model and deploy your changes to production by updating the database schema without having to drop and re-create the database
 
 1)Disable the initializer that you set up earlier by commenting out or deleting the contexts element that you added to the application Web.config file.
+
+2)Also in the application Web.config file, change the name of the database in the connection string to ContosoUniversity2.
+
+
