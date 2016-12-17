@@ -44,7 +44,7 @@ Because the Seed method runs every time you execute the update-database command
 2)Build the project
 
 
-6)
+6)run update-database to create the database in sql
 
 
 
