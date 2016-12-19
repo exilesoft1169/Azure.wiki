@@ -7,8 +7,7 @@ the unit test code is
 
 
 ``
-namespace EssentialTools.Tests
-{
+
     [TestClass]
     public class UnitTest1
     {
@@ -67,5 +66,5 @@ namespace EssentialTools.Tests
 
 
     }
-}
+
 ``
