@@ -1,3 +1,10 @@
+
+
+Inorder to create a queue account first you have to create a general purpose account and
+you cannot see the blob messages getting saved. There is a container too.
+
+
+
 `
 
 
