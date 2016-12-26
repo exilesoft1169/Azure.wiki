@@ -13,5 +13,7 @@ http://stackoverflow.com/questions/25487088/azure-storage-emulator-failed-to-ini
 
 WDALogs Table in server explorer contains the diagnostics messages
 
+Read more about https://docs.microsoft.com/en-us/azure/cloud-services/cloud-services-dotnet-diagnostics-storage
+
 
 
