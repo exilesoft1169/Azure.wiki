@@ -11,5 +11,9 @@
 5) What is fabric controller?
 Fabric controller is used for managing health life cycle of VMs
 
+6) What is a cluster or stamp? cluster is 20 racks.
+
+7)
+
 
 
