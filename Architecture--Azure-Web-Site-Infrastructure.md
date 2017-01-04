@@ -3,3 +3,8 @@
 2) How do I check the nearest azure region ? do a azure speed test with http://azurespeedtest.azurewebsites.net/ and check
    results
 
+3) Do all azure services available in a given azure region? No the services available will get varied from region to region.
+   you can check the current available services in regions by https://azure.microsoft.com/en-us/regions/services/
+
+4)
+
