@@ -17,5 +17,10 @@ Fabric controller is used for managing health life cycle of VMs
 
 8) A given geographical location in azure how many regions available? Most of the time it is two
 
+9) Why high availability is valuable? If a VM gets off on a track then VM services can be accessed through another VM
+   So we have to make this field true
+
+10)
+
 
 
