@@ -8,7 +8,8 @@
 
 4) What is affinity groups? azure resources are kept near to each other so it will help the performance by minimizing the latency
 
-5) 
+5) What is fabric controller?
+Fabric controller is used for managing health life cycle of VMs
 
 
 
