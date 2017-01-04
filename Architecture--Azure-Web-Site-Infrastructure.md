@@ -6,5 +6,9 @@
 3) Do all azure services available in a given azure region? No the services available will get varied from region to region.
    you can check the current available services in regions by https://azure.microsoft.com/en-us/regions/services/
 
-4)
+4) What is affinity groups? azure resources are kept near to each other so it will help the performance by minimizing the latency
+
+5) 
+
+
 
