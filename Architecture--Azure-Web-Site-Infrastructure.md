@@ -22,5 +22,9 @@ Fabric controller is used for managing health life cycle of VMs
 
 10) What is Azure AD? A location that keeps O365 account data,join windows 10 machines and etc
 
+11) What are the possibilities a global administrator can delete a directory? if he is the only global admin user and there are no applications
+
+12)
+
 
 
