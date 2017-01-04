@@ -15,7 +15,7 @@ Fabric controller is used for managing health life cycle of VMs
 
 7) Does affinity group vms will locate in same stamp? yes
 
-8)
+8) A given geographical location in azure how many regions available? Most of the time it is two
 
 
 
