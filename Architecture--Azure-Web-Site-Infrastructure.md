@@ -20,7 +20,7 @@ Fabric controller is used for managing health life cycle of VMs
 9) Why high availability is valuable? If a VM gets off on a track then VM services can be accessed through another VM
    So we have to make this field true
 
-10)
+10) What is Azure AD? A location that keeps O365 account data,join windows 10 machines and etc
 
 
 
