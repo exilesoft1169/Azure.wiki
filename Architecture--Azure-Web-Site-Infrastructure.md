@@ -13,7 +13,9 @@ Fabric controller is used for managing health life cycle of VMs
 
 6) What is a cluster or stamp? cluster is 20 racks.
 
-7)
+7) Does affinity group vms will locate in same stamp? yes
+
+8)
 
 
 
