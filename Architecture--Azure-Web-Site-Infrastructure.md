@@ -24,7 +24,9 @@ Fabric controller is used for managing health life cycle of VMs
 
 11) What are the possibilities a global administrator can delete a directory? if he is the only global admin user and there are no applications
 
-12)
+12) What does in configure section will include in your active directory? It will include the properties of azure ad and you set the multi factor authentication and etc.
+
+13)
 
 
 
