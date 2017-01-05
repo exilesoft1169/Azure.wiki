@@ -26,7 +26,9 @@ Fabric controller is used for managing health life cycle of VMs
 
 12) What does in configure section will include in your active directory? It will include the properties of azure ad and you set the multi factor authentication and etc.
 
-13)
+13) What does application section includes in azure ad? It has the third party tolls that can connect to azure
+
+14) 
 
 
 
